@@ -14,9 +14,9 @@ Gem::Specification.new do |gem|
 
   gem.add_dependency('activesupport', '>= 7.0', '< 9')
   gem.add_dependency('benchmark') # lib/ontologies_api_client/http.rb; leaves Ruby's default gems in 4.0
-  gem.add_dependency('excon','0.112.0')
-  gem.add_dependency('faraday')
-  gem.add_dependency('faraday-excon', '~> 2.0.0')
+  gem.add_dependency('excon', '~> 1.5') # 1.5.0 redacts credentials on redirects
+  gem.add_dependency('faraday', '~> 2.14', '>= 2.14.3') # 2.14.3 fixes SSRF and DoS advisories
+  gem.add_dependency('faraday-excon', '~> 2.4')
   gem.add_dependency('faraday-multipart')
   gem.add_dependency('lz4_flex', '~> 1.1.2')
   gem.add_dependency('multi_json')
