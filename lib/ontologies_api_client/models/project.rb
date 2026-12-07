@@ -7,7 +7,7 @@ module LinkedData
         include LinkedData::Client::Collection
         include LinkedData::Client::ReadWrite
 
-        @media_type = "https://schema.org/ResearchProject"
+        @media_type = "http://schema.org/ResearchProject"
       end
     end
   end
